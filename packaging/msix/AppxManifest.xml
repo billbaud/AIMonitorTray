@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  MSIX manifest for AI Endpoint Monitor Tray — filled with Partner Center identity.
+
+  IMPORTANT: Before running pack.ps1, verify the Publisher value below is
+  character-for-character identical to what Partner Center shows under
+  Product management > Product identity > Package/Identity/Publisher.
+  Copy-paste it directly from the browser — do not type it by hand.
+
+  Current values (from Partner Center screenshot):
+    Name              = BillBaud.AIMonitorTray
+    Publisher         = CN=4084ABC1-F0A8-47C3-96B6-804C83178863
+    PublisherDisplay  = BillBaud
+    Version           = updated by pack.ps1 at build time
+-->
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap rescap">
+
+  <Identity
+    Name="BillBaud.AIMonitorTray"
+    Publisher="CN=4084ABC1-F0A8-47C3-96B6-804C83178863"
+    Version="1.0.0.0" />
+
+  <Properties>
+    <DisplayName>AI Monitor Tray</DisplayName>
+    <PublisherDisplayName>BillBaud</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+
+  <Dependencies>
+    <!-- Windows 10 2004 (19041) minimum; tested to Windows 11 23H2 (22631) -->
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.22631.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="en-us" />
+  </Resources>
+
+  <Applications>
+    <Application
+      Id="App"
+      Executable="AIMonitorTray\AIMonitorTray.exe"
+      EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements
+        DisplayName="AI Monitor Tray"
+        Description="Independent tray monitor for local and remote AI model endpoints."
+        BackgroundColor="transparent"
+        Square150x150Logo="Assets\Square150x150Logo.png"
+        Square44x44Logo="Assets\Square44x44Logo.png">
+        <uap:DefaultTile
+          Wide310x150Logo="Assets\Wide310x150Logo.png"
+          Square310x310Logo="Assets\Square310x310Logo.png" />
+        <uap:SplashScreen Image="Assets\SplashScreen.png" />
+      </uap:VisualElements>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <!-- runFullTrust is required for packaged Desktop Bridge apps -->
+    <rescap:Capability Name="runFullTrust" />
+    <!-- internetClient allows outbound HTTP/HTTPS to monitored endpoints -->
+    <Capability Name="internetClient" />
+  </Capabilities>
+
+</Package>

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.spec
+!AIMonitorTray.spec
+build/
+dist/
+assets/*.ico
+assets/*.png
+packaging/msix/Assets/
+*.log
+tray_*.png
+virtual_capture*.png
+config.json

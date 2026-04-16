@@ -1,0 +1,15 @@
+{
+  "api_base": "",
+  "poll_seconds": 2.0,
+  "notify_on_change": true,
+  "notify_cooldown_seconds": 10,
+  "notify_on_model_start": true,
+  "notify_on_model_stop": false,
+  "model_notify_cooldown_seconds": 5,
+  "show_connections": true,
+  "assume_busy_if_connections": true,
+  "toast_app_id": "AIEndpointMonitorTray",
+  "toast_icon_path": "",
+  "log_to_stdout": false,
+  "runtime_command": ""
+}

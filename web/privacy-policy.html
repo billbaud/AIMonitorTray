@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Monitor Tray Privacy Policy</title>
+  <meta
+    name="description"
+    content="Privacy policy for AI Monitor Tray, an independent Windows tray utility for monitoring local or remote AI model endpoints."
+  />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #030505;
+      --panel: #0a0f12;
+      --text: #eef3f5;
+      --muted: #9eb0b8;
+      --accent: #ffffff;
+      --line: rgba(255, 255, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(255, 255, 255, 0.08), transparent 35%),
+        linear-gradient(180deg, #06090b 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 48px auto;
+      padding: 28px;
+      background: rgba(10, 15, 18, 0.9);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    h1,
+    h2 {
+      margin: 0 0 16px;
+      letter-spacing: 0.03em;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 6vw, 3rem);
+    }
+
+    h2 {
+      margin-top: 28px;
+      font-size: 1.1rem;
+    }
+
+    p,
+    li {
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .lead {
+      color: var(--text);
+      font-size: 1.05rem;
+    }
+
+    .meta {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>AI Monitor Tray Privacy Policy</h1>
+    <p class="lead">
+      AI Monitor Tray is an independent Windows tray utility for monitoring local or
+      remote AI model endpoints. It does not require account creation and does not
+      intentionally collect personal information.
+    </p>
+    <p class="lead">
+      This app is not affiliated with or endorsed by Ollama or any AI model provider.
+    </p>
+
+    <h2>What the app does</h2>
+    <p>
+      The app polls a configured HTTP or HTTPS endpoint to check whether an
+      AI model server is reachable and whether any models are currently active.
+      It displays a colour-coded tray icon and sends optional Windows toast
+      notifications when the status changes.
+    </p>
+
+    <h2>Information the app processes</h2>
+    <p>The app may process the following as part of normal operation:</p>
+    <ul>
+      <li>the endpoint URL you configure</li>
+      <li>HTTP or HTTPS responses from the configured endpoint, such as version and model status data</li>
+      <li>local process names, used to detect whether a compatible runtime is running</li>
+      <li>local TCP connection counts related to the configured endpoint port</li>
+      <li>your local configuration settings</li>
+    </ul>
+
+    <h2>How information is used</h2>
+    <p>
+      This information is used only to display endpoint status in the system tray
+      and to send optional notifications. It is not used to build profiles, target
+      advertising, or identify you personally.
+    </p>
+
+    <h2>Data sharing</h2>
+    <p>
+      The app does not send your information to the developer or to any
+      third-party analytics service.
+    </p>
+    <p>
+      When you configure a remote endpoint, the app sends requests directly from
+      your device to that endpoint. Any information handled by that remote endpoint
+      is governed by the privacy practices of that endpoint operator.
+    </p>
+
+    <h2>Local data on your device</h2>
+    <p>
+      Configuration data is stored locally on your Windows device at:
+    </p>
+    <p><code>%LOCALAPPDATA%\AIMonitorTray\config.json</code></p>
+    <p>
+      The app does not require a cloud account and does not upload configuration
+      data to the developer.
+    </p>
+
+    <h2>Security</h2>
+    <p>
+      If you monitor a remote endpoint, prefer HTTPS wherever available.
+      HTTP sends requests without transport encryption.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      AI Monitor Tray is a general-purpose utility and is not designed to collect
+      personal information from children.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      This privacy policy may be updated if the app's features change in the future.
+      The current version is always available at this URL.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      For questions or support, visit the app's
+      <a href="https://apps.microsoft.com/detail/9P9QH23LGF9P">Microsoft Store page</a>.
+    </p>
+
+    <div class="meta">
+      Last updated: 2026-04-16<br />
+      App: <a href="https://apps.microsoft.com/detail/9P9QH23LGF9P">AI Monitor Tray on Microsoft Store</a>
+    </div>
+  </main>
+</body>
+</html>
